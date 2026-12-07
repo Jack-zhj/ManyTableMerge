@@ -1,0 +1,30 @@
+# ---- 打包产物 ----
+build/
+build[0-9]*/
+dist/
+release/
+*.pyz
+
+# ---- 构建日志 / 自检输出 ----
+*.log
+exe_selftest*.txt
+src_selftest*.txt
+selftest.txt
+
+# ---- 开发期离屏截图（保留 assets/preview.png）----
+ui_*.png
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# ---- 系统 / 编辑器 ----
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
